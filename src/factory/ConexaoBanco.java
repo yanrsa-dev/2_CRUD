@@ -8,11 +8,11 @@ public class ConexaoBanco {
         // Dados de teste para o banco de dados
 
         //url do database jdbc: postgresql = conexao postgre-java/ localhost: 5432 = porta / universidade = db
-        private static final String url = "jdbc:postgresql://postgres-db.cctx3fvpbtwl.us-east-1.rds.amazonaws.com:5432/universidade";
+        private static final String url = "jdbc:postgresql://api-crud.cnvqzbu6wp5x.us-east-1.rds.amazonaws.com/pg";
         //username do db
         private static final String usuario = "postgres";
         //senha do db
-        private static final String senha = "psql2006";
+        private static final String senha = "postgres";
         
      public static Connection receberConexao() throws SQLException {
     return DriverManager.getConnection(url, usuario, senha);
